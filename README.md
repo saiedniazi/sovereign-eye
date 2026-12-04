@@ -1,11 +1,23 @@
-<div align="center">
+# د رسمي مکتوب ټیمپلېټ
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+اکسیل او ورډ. تاسو یوازې لیکنه کوئ. لوګو، سرلیک، بسم الله او د پاڼې بڼه چمتو ده.
 
-  <h1>Built with AI Studio</h2>
+## فایلونه
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- `templates/maktub-template.xlsx` — لومړی د «لیکنه» پاڼه ډکه کړئ، بیا د «مکتوب» پاڼه چاپ کړئ
+- `templates/maktub-template.docx` — پر خړ ځای کلیک وکړئ او ولیکئ
+- `templates/assets/emblem-069.png` — د ۰۶۹ نښه
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## اکسیل
 
-</div>
+1. شنه خانې د هر مکتوب لپاره ډکې کړئ. کریمې خانې مخکې ډکې دي.
+2. د محرمیت او استعجالیت درجه له لیست څخه وټاکئ.
+3. نېټه لکه ۱۴۰۵/۱/۲۹ ولیکئ. په متن کې نوې کرښه: Alt+Enter.
+4. د «مکتوب» پاڼې ته لاړ شئ او File → Print یا PDF وټاکئ.
+5. که متن ډېر اوږد شي، همدا لیک په ورډ کې ولیکئ. هلته لاسلیک تر متن وروسته راځي. په اکسیل کې لاسلیک د پاڼې په پای کې پاتې کېږي.
+
+## ورډ
+
+پر خړ لیک کلیک وکړئ؛ هغه پخپله پاکېږي. سلام او «والسلام» مخکې لیکل شوي دي. له Save As سره نوې کاپي وساتئ، چې اصلي ټیمپلېټ تش پاتې شي.
+
+بڼه تړل شوې ده. د خلاصولو لپاره: Review → Unprotect. پاسورډ نشته.
